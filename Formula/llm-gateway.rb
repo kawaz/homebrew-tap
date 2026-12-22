@@ -1,28 +1,28 @@
 class LlmGateway < Formula
   desc "A thin LLM proxy that keeps authentication out of the client's way"
   homepage "https://github.com/kawaz/llm-gateway"
-  version "0.76.5"
+  version "0.76.6"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/kawaz/llm-gateway/releases/download/v#{version}/llm-gateway-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "0634152db2241248b0e919e78c45fe72fbd2a33b17c993d01207443e477bcb97"
+      sha256 "635673a2e6c9e3be0abff9ec0d0e55cc5350b2461042d649904df0229fdb3d27"
     end
     on_intel do
       url "https://github.com/kawaz/llm-gateway/releases/download/v#{version}/llm-gateway-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "bf7103916c6a451305709916471d979006869ba08fdecb08a01843df3578960a"
+      sha256 "0e458d0237ea9bf36e16635064e1312b622203d01733c8162f8e8b36d17fd2b1"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/kawaz/llm-gateway/releases/download/v#{version}/llm-gateway-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "076d609252ef524ae77a9fe826d01ebe4ebba5fd7e4404e83bd7721916ea0fb4"
+      sha256 "020aab7ed4f2eb30dd117a1b87691cbf81ede546d1120c81d02bf256269c5dae"
     end
     on_intel do
       url "https://github.com/kawaz/llm-gateway/releases/download/v#{version}/llm-gateway-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0f8f075294cba5433736f24c347b1473bcea4a02397bbd056ea7bebd0b1640af"
+      sha256 "57517c214c9444c8c523ceaacdf4b42afdfabc231a211e1f22c5cc957b2d421b"
     end
   end
 
