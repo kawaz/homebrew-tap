@@ -1,28 +1,28 @@
 class BumpSemver < Formula
   desc "Focused semver bump CLI: detect by basename and operate on Cargo.toml / *.json / VERSION"
   homepage "https://github.com/kawaz/bump-semver"
-  version "0.48.2"
+  version "0.49.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/kawaz/bump-semver/releases/download/v#{version}/bump-semver-darwin-arm64"
-      sha256 "ecfd0499a9e7327b1ddffacf45cc462c930cf05ee237fb84de7317dbaf984dcf"
+      sha256 "2e77ba3f727bdbe359755e2a1c9e4b3c6dc19697c95f49d410450fedb1877818"
     end
     on_intel do
       url "https://github.com/kawaz/bump-semver/releases/download/v#{version}/bump-semver-darwin-amd64"
-      sha256 "67f53b98f5ac931b985b6d69ad0bc841ef903e454cda45fcf18fc586c34c3790"
+      sha256 "81b0f879ab12acf3735ee2d1dc50aff89c0b55aef9796ab1ff7ad732cc921e19"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/kawaz/bump-semver/releases/download/v#{version}/bump-semver-linux-arm64"
-      sha256 "f43bfb521b455f0ba9bf0eb97d2d468e4fb103d44198cbdbea11f7b050ce40fe"
+      sha256 "1c9ba8183e80437a8e7a052763e5b4a28d74d7d6caca5064bc33795356242afb"
     end
     on_intel do
       url "https://github.com/kawaz/bump-semver/releases/download/v#{version}/bump-semver-linux-amd64"
-      sha256 "0e2dd28b5d0e718a70894796fefe293d4f9bd2dec3e9cc39f46dfe5f4b534890"
+      sha256 "993b4d176a88e5fa3b850decb23fb9b8c0e95c9e51ebee309555727ab9fde930"
     end
   end
 
